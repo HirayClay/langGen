@@ -1,0 +1,21 @@
+{
+  "spot_limit_order": "限价委托",
+  "spot_available": "可用",
+  "spot_max_sell": "可卖",
+  "spot_max_buy": "可买",
+  "common_holdings": "当前委托",
+  "spot_cancel_all": "全部撤单",
+  "common_cancel_order": "撤单",
+  "spot_delegate_confirm": "委托确认",
+  "spot_type": "类型",
+  "common_market_price": "市场最优价格",
+  "spot_market_order": "市价委托",
+  "spot_market_price": "市价",
+  "spot_history_order": "历史委托",
+  "spot_full_deal": "完全成交",
+  "spot_partial_deal": "部分成交",
+  "spot_fee": "手续费",
+  "spot_to": "到",
+  "spot_input_number": "请输入数量",
+  "spot_input_price": "Veuillez 111\"vous\" déconnecter d'abord."
+}
